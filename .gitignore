@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.coverage
+.pytest_cache/
+.ruff_cache/
+
+# run outputs
+runs/
+reports/*.html
+*.eval.json
+
+# baselines (keep tracked baselines; ignore local-only ones)
+baselines/_local_*
+
+.DS_Store
+.vscode/
