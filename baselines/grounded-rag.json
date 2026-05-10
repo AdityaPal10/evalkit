@@ -1,0 +1,7 @@
+{
+  "sq-001": { "groundedness": 0.92, "citation_accuracy": 0.83 },
+  "sq-002": { "groundedness": 0.90, "citation_accuracy": 0.75 },
+  "sq-003": { "groundedness": 0.95, "citation_accuracy": 0.80 },
+  "sq-004": { "groundedness": 0.88, "citation_accuracy": 0.70 },
+  "sq-005": { "groundedness": 0.93, "citation_accuracy": 0.78 }
+}
