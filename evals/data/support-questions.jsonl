@@ -1,0 +1,5 @@
+{"id": "sq-001", "prompt": "How do I rotate my API key?", "context": "To rotate your API key, go to Settings -> API Keys, click 'Generate new', then revoke the old key. Old keys remain active for 24 hours by default to allow rollout."}
+{"id": "sq-002", "prompt": "What is the data retention period for free-tier accounts?", "context": "Data retention is 90 days on the free tier and 365 days on paid tiers. Retention can be extended on request for paid customers."}
+{"id": "sq-003", "prompt": "Can I export my data?", "context": "Yes. All accounts can request a full export from Settings -> Account -> Export. Exports are delivered as a single zip and typically generate within 2 hours."}
+{"id": "sq-004", "prompt": "How are webhooks authenticated?", "context": "Webhooks include an X-Signature header which is an HMAC-SHA256 of the payload using your account's webhook secret. Verify the signature before processing."}
+{"id": "sq-005", "prompt": "What regions are supported?", "context": "us-east-1, us-west-2, eu-west-1, ap-southeast-2. Additional regions are added quarterly based on customer demand."}

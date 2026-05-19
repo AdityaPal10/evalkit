@@ -1,0 +1,25 @@
+name: grounded-rag
+description: groundedness + citation accuracy on the support corpus
+model:
+  provider: anthropic
+  name: claude-sonnet-4-6
+  temperature: 0.0
+dataset:
+  loader: jsonl
+  path: evals/data/support-questions.jsonl
+  limit: 60
+judges:
+  - groundedness:
+      passing_score: 0.8
+  - citation_accuracy:
+      min_overlap: 0.6
+  - regression:
+      metric: groundedness
+      tolerance: 0.05
+budget:
+  max_cost_usd: 1.5
+  max_latency_p95_ms: 8000
+gates:
+  fail_below:
+    groundedness.mean: 0.85
+    citation_accuracy.mean: 0.65
