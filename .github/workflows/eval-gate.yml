@@ -1,0 +1,26 @@
+name: eval gate
+
+on:
+  pull_request:
+    paths:
+      - "evalkit/**"
+      - "evals/**"
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -e .
+      - name: run grounded-rag eval (gates job on threshold)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          evalkit run evals/grounded-rag.eval.yaml --report reports/eval.html
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-report
+          path: reports/
